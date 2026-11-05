@@ -12,8 +12,11 @@ How do body mechanics and interactions with the environment produce behavior or 
 ## Body design and adaptation
 
 - **Evolving virtual creatures** - Genetic search jointly evolves articulated bodies and neural controllers in simulated physics. Swimming, walking, jumping and following emerge under researcher-specified fitness functions. [Sims 1994](<https://www.karlsims.com/papers/siggraph94.pdf> "Evolving Virtual Creatures; SIGGRAPH"); [video](<https://www.karlsims.com/evolved-virtual-creatures.html>).
+- **Evolved physical robots** - Bodies and controllers evolve for locomotion in simulation. Three printed robots reproduce the resulting movements after motors are inserted by hand. Slipping causes travel distances to differ from simulation. [Lipson and Pollack 2000](<https://doi.org/10.1038/35023115> "Automatic design and manufacture of robotic lifeforms; Nature").
+- **Self-reproducing modular robots** - Four motorized cubes assemble a functional copy in 2.5 minutes. Module controllers execute preset motion schedules. People replenish cubes at two feeding sites, and the baseplate supplies power. [Zykov et al. 2005](<https://doi.org/10.1038/435163a> "Self-reproducing machines; Nature").
 - **Robot self-modeling** - A four-legged robot tests actions that discriminate candidate models of its body, then uses a model to generate gaits. After a leg segment is removed, revised models support compensatory walking. [Bongard et al. 2006](<https://doi.org/10.1126/science.1133687> "Resilient Machines Through Continuous Self-Modeling; Science").
 - **Intelligent trial and error** - A behavior map computed before deployment guides rapid adaptation after damage. Tests use a physical hexapod and a simulated arm; recovery reuses prior search rather than discovering all behaviors after injury. [Cully et al. 2015](<https://doi.org/10.1038/nature14422> "Robots that can adapt like animals; Nature").
+- **Robot metabolism** - Motorized magnetic links form larger 3D bodies and replace a depleted part with a supplied module. Operators command each physical demonstration, including the use of preset motion scripts. [Wyder et al. 2025](<https://pmc.ncbi.nlm.nih.gov/articles/PMC12266095/> "Robot metabolism: Toward machines that can grow by consuming other machines; Science Advances"); [code](<https://github.com/RobotMetabolism>).
 
 ## Open questions
 
